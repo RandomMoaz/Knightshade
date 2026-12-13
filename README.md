@@ -4,7 +4,7 @@
 
 **Chess in your terminal.** Play a friend, take on ten computer personalities, train tactics on real Lichess puzzles, or challenge someone across the network, all without leaving the command line.
 
-[![CI](https://github.com/RandomMoaz/Knightshade/actions/workflows/ci.yml/badge.svg)](https://github.com/RandomMoaz/Knightshade/actions/workflows/ci.yml)
+[![CI](https://github.com/RandomMoaz/Knightshade/actions/workflows/ci.yml/badge.svg)](https://github.com/RandomMoaz/Knightshade/ci.yml)
 [![Rust](https://img.shields.io/badge/rust-1.85%2B-orange?logo=rust)](https://www.rust-lang.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
